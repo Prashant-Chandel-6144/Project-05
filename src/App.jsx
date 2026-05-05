@@ -17,7 +17,7 @@ function App() {
         
       })
       .catch((err) => console.log(err));
-  }, [page + 1]);
+  }, [page]);
   if (!users) return <div className="app-header"><h1>Loading...</h1></div>;
 console.log(users);
 
@@ -98,7 +98,7 @@ console.log(users);
         <button 
           className="nav-button previous"
           onClick={() => setPage(page - 1)}
-          disabled={page === 1}
+          disabled={page === 0}
         >
           Previous
         </button>
